@@ -19,7 +19,7 @@
         }
         
         .header {
-            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            background: linear-gradient(135deg, #0b8059 0%, #059669 100%);
             color: white;
             padding: 40px 20px;
             text-align: center;
@@ -64,7 +64,7 @@
         
         h2 {
             font-size: 1.4rem;
-            color: #10b981;
+            color: #0b8059;
             margin-top: 32px;
             margin-bottom: 16px;
             padding-bottom: 8px;
@@ -92,7 +92,7 @@
         
         .highlight {
             background: #f0fdf4;
-            border-left: 4px solid #10b981;
+            border-left: 4px solid #0b8059;
             padding: 16px 20px;
             margin: 20px 0;
             border-radius: 0 8px 8px 0;
@@ -124,7 +124,7 @@
         }
         
         footer a {
-            color: #10b981;
+            color: #0b8059;
             text-decoration: none;
         }
         
@@ -146,8 +146,11 @@
             .container { max-width: 940px; }
         }
 </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<main id="main" tabindex="-1">
     <div class="header">
         <a href="index.html">← Back to Tip Calc - Tracker</a>
         <h1>Terms & Conditions</h1>
@@ -251,8 +254,8 @@
             <p><strong>Email:</strong> essentialdevteam@gmail.com</p>
         </div>
     </div>
-    
-    <footer>
+</main>
+<footer>
         <p>&copy; 2026 Tip Calc - Tracker. All rights reserved.</p>
         <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></p>
     </footer>
